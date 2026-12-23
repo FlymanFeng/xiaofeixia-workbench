@@ -1,0 +1,54 @@
+{
+  "updatedAt": "演示内容",
+  "intro": {"guideDocPath": "content/demo.md"},
+  "weekly": [
+    {"title":"AI 分析的重点是业务语境与结果验证","summary":"生成查询只是其中一步，真正的可信度来自正确语义、正确数据和可复核结果。","source":"官方实践入口","url":"https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude","why":"数据字典、可靠查询和验收标准，比堆叠 Agent 数量更关键。","tag":"Data Agent"},
+    {"title":"AI 产品应区分 Agent 活动与用户价值","summary":"自动查询和功能使用量不能直接代替用户是否解决问题、是否获得真实收益。","source":"产品分析实践","url":"https://mixpanel.com/blog/agent-vs-human-queries","why":"同时看任务结果、自动化行为和真实增量，避免无效自动化。","tag":"产品指标"},
+    {"title":"个性化推荐需要区分自然吸引与真实增量","summary":"将内容自身吸引力与推荐动作带来的改变分开，并用实验校准。","source":"推荐系统实践","url":"https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96","why":"高互动不等于推荐增量，需要回答没有这次分发是否仍会发生。","tag":"因果价值"}
+  ],
+  "dataAgent": {
+    "summary": "从接需求、执行查询、写报告，升级为拥有可重复交付、可验证、能被持续使用的分析产品。",
+    "principles": [
+      {"title":"业务先于查询","text":"先定义用户任务、对象、时间窗口、指标口径和停止条件，再决定是否取数。"},
+      {"title":"语义先于模型","text":"把表关系、指标定义、可靠查询、历史错误和适用边界沉淀为可复用资产。"},
+      {"title":"验收先于自动化","text":"不仅看查询能否执行，还要核对结果、业务动作、成本、权限与失败回退。"}
+    ],
+    "capabilities": [
+      {"label":"业务任务","value":"开放问题 → 任务契约与验收标准"},
+      {"label":"语义资产","value":"表与指标 → 可信查询与边界说明"},
+      {"label":"工具执行","value":"执行动作 → 权限、成本、审计与恢复"},
+      {"label":"业务交付","value":"分析结果 → 可复用入口与持续反馈"}
+    ],
+    "evaluation": [
+      {"name":"任务理解","check":"对象、范围、时间、粒度是否对齐"},
+      {"name":"语义与数据","check":"表、字段、关联、分母、单位是否正确"},
+      {"name":"执行与工具","check":"权限、查询成本、失败恢复和过程追溯"},
+      {"name":"结果正确性","check":"与可信查询、已知结果或人工核验一致"},
+      {"name":"业务价值","check":"是否支持决策、减少取数与返工"},
+      {"name":"成本与风险","check":"时延、成本、隐私、错误行动和人工接管"}
+    ],
+    "sources": [
+      {"title":"业务语义与分析验证实践","url":"https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude"},
+      {"title":"已验证查询与分析评测","url":"https://docs.snowflake.cn/zh/user-guide/snowflake-cortex/cortex-analyst-evaluations"},
+      {"title":"业务上下文与分析 Agent","url":"https://docs.databricks.com/aws/en/genie-agents/concepts"},
+      {"title":"端到端业务交付实践","url":"https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1"}
+    ]
+  },
+  "evaluation": {
+    "formula":["任务质量","用户体验","业务增量","单位成本","风险护栏"],
+    "notes":[
+      "离线评测用真实问题和可信结果做真值，检查查询、数值与边界，不只看语言是否合理。",
+      "在线实验判断真实增量，不能把自然转化、策略选择或 Agent 自增活动算成收益。",
+      "Data Agent 还要核验语义、执行、权限与端到端交付，不能用通用聊天评分替代。"
+    ]
+  },
+  "cases": [
+    {"title":"把实验经验沉淀为持续学习的商业决策","summary":"从分散规则转向可学习决策，让目标、反馈与动作形成闭环。","url":"https://blog.duolingo.com/machine-learning-ads","source":"产品实践","lesson":"规则实验不是终点，持续反馈和决策能力才是产品资产。"},
+    {"title":"用用户状态连接增长目标与产品动作","summary":"用当前、风险、沉默、复活等状态组织产品动作，避免围绕虚荣指标工作。","url":"https://blog.duolingo.com/growth-model-duolingo","source":"增长实践","lesson":"分层只有改变动作和结果才有意义。"},
+    {"title":"自动分析需要问题与结论的评测体系","summary":"用问题分类、结论质量和验收集衡量自动分析是否可靠。","url":"https://amplitude.com/blog/eval-driven-development","source":"分析产品实践","lesson":"业务问题库和验收样例是分析 Agent 的产品基础。"}
+  ],
+  "cognition": [
+    {"title":"分析产物的终点是可复用的业务接口。","text":"能被现有工作流持续使用，才算从一次回答转成持续交付。"},
+    {"title":"前沿方法必须改变决策才值得投入。","text":"方法名不是价值，必须回答对谁做什么、为什么有效、何时停止。"}
+  ]
+}

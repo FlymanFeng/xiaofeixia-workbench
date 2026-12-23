@@ -1,0 +1,11 @@
+[
+  {"id":"T1","title":"增量人群与预算分配","group":"causal","tier":"first","status":"未开始","business":"把有限干预分配给真正有增量的人","insight":"区分自然转化与干预增量，识别反作用人群。","url":"https://www.kaggle.com/datasets/arashnic/uplift-modeling"},
+  {"id":"T2","title":"未上线策略的离线评估","group":"causal","tier":"first","status":"未开始","business":"用历史策略日志评估新策略","insight":"比较不同估计器的偏差与方差，明确离线结论的可信边界。","url":"https://research.zozo.com/data.html"},
+  {"id":"T3","title":"新用户早期行为与首次关键转化","group":"behavior","tier":"first","status":"未开始","business":"识别新用户早期关键行为信号","insight":"不只追求预测精度，还要检查行为路径与时间漂移。","url":"https://www.kaggle.com/competitions/airbnb-recruiting-new-user-bookings"},
+  {"id":"T4","title":"多目标行为价值权衡","group":"behavior","tier":"first","status":"未开始","business":"把不同用户行为的价值写进目标","insight":"比较目标权重变化对产品结果和资源分配的影响。","url":"https://www.kaggle.com/competitions/otto-recommender-system"},
+  {"id":"T5","title":"双边供需与稀缺资源调度","group":"supply","tier":"first","status":"未开始","business":"在容量约束下匹配供给与需求","insight":"同时评估匹配效率、供给负载和用户体验。","url":"https://connect.informs.org/tsl/tslresources/datachallenge"},
+  {"id":"T6","title":"双向偏好与非对称匹配","group":"supply","tier":"second","status":"未开始","business":"区分选择方与被选择方的不同偏好","insight":"探索偏好结构和可匹配规模，不把画像当真实互动结果。","url":"https://www.kaggle.com/datasets/andrewmvd/okcupid-profiles"},
+  {"id":"T7","title":"异常发现与多维根因定位","group":"time","tier":"first","status":"未开始","business":"从指标异常走到具体原因","insight":"评估根因定位是否缩短排查路径，而非只评检测精度。","url":"https://github.com/NetManAIOps/MultiDimension-Localization"},
+  {"id":"T8","title":"告警时点与误报漏报成本","group":"time","tier":"second","status":"未开始","business":"平衡异常发现速度和运营负担","insight":"把发现时点、误报、漏报与处置成本放在一起评价。","url":"https://github.com/numenta/NAB"},
+  {"id":"T9","title":"将运营经验转成模型约束","group":"supply","tier":"second","status":"未开始","business":"把人的隐性经验沉淀为可学习规则","insight":"比较纯优化与人机协作的取舍，识别经验何时真正有帮助。","url":"https://routingchallenge.mit.edu/"}
+]

@@ -1,0 +1,34 @@
+{
+  "weekly": {
+    "title": "先收拢重点，再扩工作范围。",
+    "summary": "本周示例围绕任务验收、指标口径和重复手工流程展开。所有内容均为中性演示，不对应真实业务。",
+    "actions": [
+      {"priority": "P0", "text": "确认核心任务的使用者和验收标准"},
+      {"priority": "P1", "text": "为共用指标补齐口径对照"},
+      {"priority": "P1", "text": "清理一个重复手工步骤"}
+    ],
+    "confirmations": [
+      "是否先收口一个正在使用的工作流，再增加新的内容模块？",
+      "哪个外部依赖需要升级协调？",
+      "下周是否保留一个固定的复盘时间？"
+    ]
+  },
+  "projects": [
+    {"name":"个人知识库","domain":"知识与学习","status":"持续整理","updated":"本周","summary":"统一笔记、阅读和项目结论，保留来源、日期与未验证边界。","category":"学习","source":"content/demo.md"},
+    {"name":"分析工作流","domain":"数据与决策","status":"可用","updated":"本周","summary":"将业务问题、指标口径、执行过程和结果验收接成可复核的工作流。","category":"工作","source":"content/demo.md"},
+    {"name":"AI 产品观察","domain":"AI 与技术","status":"持续跟踪","updated":"本周","summary":"收集真实产品案例，关注用户价值、成本、风险和业务可迁移性。","category":"AI","source":"content/demo.md"},
+    {"name":"自动化与复盘","domain":"效率与系统","status":"迭代中","updated":"本周","summary":"只在有实际重复需求时自动化，定期复盘是否真的减少工作负担。","category":"效率","source":"content/demo.md"}
+  ],
+  "externalCards": [
+    {"title":"产品价值应与使用行为分开衡量","project":"产品与运营","practice":"关注用户问题是否解决，不把功能调用量直接当业务收益。","insight":"从使用量转向任务结果与真实增量。"},
+    {"title":"分析 Agent 的核心是业务语义与验收","project":"Data Agent 与 FDE","practice":"把指标、可靠查询、业务边界和正确结果沉淀为可复用资产。","insight":"从一次回答升级为可持续交付的分析工作流。"},
+    {"title":"个性化价值需要识别真实增量","project":"推荐与因果","practice":"区分内容自身吸引力与推荐动作带来的变化，避免把自然发生当策略收益。","insight":"把自然预测与干预增量分开。"},
+    {"title":"公开课题可以转成业务方法训练","project":"前沿课题","practice":"从公开数据与真实难题出发，提炼业务同构与最小验证问题。","insight":"以形成新理解为目标，不以刷分为目标。"}
+  ],
+  "routines": [
+    {"symbol":"集","name":"内容更新","schedule":"有新内容时","output":"更新文档与索引","next":"事件驱动"},
+    {"symbol":"周","name":"周度推进审核","schedule":"每周","output":"进展、阻塞与下一步","next":"按个人节奏"},
+    {"symbol":"月","name":"月度认知复盘","schedule":"每月","output":"认知增量与研究命题","next":"月末"},
+    {"symbol":"季","name":"季度体系升华","schedule":"每季度","output":"认知演进与研究主线","next":"季末"}
+  ]
+}

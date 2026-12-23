@@ -1,0 +1,30 @@
+# OS / editors
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local preview logs
+*.log
+
+# Local-only content and generated private data
+content/private/
+data.private.js
+ai-data.private.js
+
+# Never commit credentials or connection files
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*token*
+*secret*
+*webhook*
+*cookies*

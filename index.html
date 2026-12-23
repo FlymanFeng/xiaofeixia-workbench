@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="小飞侠的个人工作与认知中枢，汇集数据分析、AI 与持续扩展的知识模块">
+  <title>小飞侠的工作台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="小飞侠的工作台首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>小飞侠的工作台</span>
+    </a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="#overview" class="active">概览</a>
+      <a href="#rhythm">复盘</a>
+      <a href="#projects">专项</a>
+      <a href="ai.html">AI+</a>
+      <a href="#insights">洞察</a>
+      <a href="#library">文库</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button search-trigger" type="button" aria-label="搜索工作台" title="搜索 ⌘K">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅色" title="切换深浅色">
+        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="overview" aria-labelledby="hero-title">
+      <div class="hero-meta reveal">
+        <span class="live-dot"></span>
+        <span>个人工作与认知中枢</span>
+        <span class="meta-separator">/</span>
+        <span id="generated-at">等待数据</span>
+      </div>
+      <h1 id="hero-title" class="reveal">把分散的工作，<br>收拢成清晰的判断。</h1>
+      <p class="hero-copy reveal">从数据分析到 AI，把持续积累的工作与认知放在同一个地方。<br class="desktop-break">每周推进事项，每月沉淀认知，每季度重构体系。</p>
+      <div class="hero-actions reveal">
+        <a class="primary-button" id="latest-weekly-link" href="#rhythm">阅读本周审核</a>
+        <button class="text-button search-trigger" type="button">查找沉淀 <span aria-hidden="true">⌘ K</span></button>
+      </div>
+    </section>
+
+    <section class="focus shell" aria-label="当前工作焦点">
+      <article class="focus-main reveal">
+        <div class="section-kicker"><span>本周焦点</span><a id="weekly-source" href="#library">查看完整审核</a></div>
+        <h2 id="focus-title">正在读取周度审核</h2>
+        <p id="focus-summary" class="focus-summary"></p>
+        <div id="focus-actions" class="action-list"></div>
+      </article>
+      <aside class="focus-aside reveal" aria-labelledby="confirm-title">
+        <div class="aside-heading">
+          <h2 id="confirm-title">待你确认</h2>
+          <span id="confirm-count" class="count-badge">0</span>
+        </div>
+        <ol id="confirm-list" class="confirm-list"></ol>
+      </aside>
+    </section>
+
+    <section class="rhythm shell" id="rhythm" aria-labelledby="rhythm-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">工作节奏</p>
+          <h2 id="rhythm-title">推进与洞察，各归其位。</h2>
+        </div>
+        <p>事实每周更新，认知按月沉淀，<br>体系在季度末重新理解。</p>
+      </div>
+      <div class="rhythm-tabs" role="tablist" aria-label="复盘节奏">
+        <button id="tab-weekly" role="tab" aria-selected="true" aria-controls="panel-weekly" data-rhythm="weekly"><span>周</span><strong>推进审核</strong><small>进展、阻塞与下一步</small></button>
+        <button id="tab-monthly" role="tab" aria-selected="false" aria-controls="panel-monthly" data-rhythm="monthly" tabindex="-1"><span>月</span><strong>认知复盘</strong><small>新证据与旧判断修正</small></button>
+        <button id="tab-quarterly" role="tab" aria-selected="false" aria-controls="panel-quarterly" data-rhythm="quarterly" tabindex="-1"><span>季</span><strong>体系升华</strong><small>认知演进与研究主线</small></button>
+      </div>
+      <div class="rhythm-panel" id="rhythm-panel" role="tabpanel" aria-labelledby="tab-weekly">
+        <div class="document-preview" id="rhythm-content"></div>
+        <aside class="document-meta">
+          <span id="rhythm-label">本周</span>
+          <h3 id="rhythm-doc-title"></h3>
+          <p id="rhythm-doc-description"></p>
+          <button class="secondary-button" id="open-rhythm-doc" type="button">阅读全文</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="projects shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">在研专项</p>
+          <h2 id="projects-title">每项工作，都能回到证据。</h2>
+        </div>
+        <button class="text-button" id="view-ledger" type="button">打开项目台账</button>
+      </div>
+      <div class="project-toolbar">
+        <div class="filter-group" role="group" aria-label="按业务域筛选">
+          <button class="filter-chip active" data-filter="all" type="button">全部</button>
+          <button class="filter-chip" data-filter="学习" type="button">学习</button>
+          <button class="filter-chip" data-filter="工作" type="button">工作</button>
+          <button class="filter-chip" data-filter="AI" type="button">AI</button>
+        </div>
+        <span id="project-count"></span>
+      </div>
+      <div id="project-list" class="project-list"></div>
+    </section>
+
+    <section class="insights shell" id="insights" aria-labelledby="insights-title">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">外部洞察与选题</p>
+          <h2 id="insights-title">外部启发，必须回到业务。</h2>
+        </div>
+        <p>只保留能映射具体假设的方法与案例，<br>不再把旧待办包装成新选题。</p>
+      </div>
+      <div id="insight-cards" class="insight-cards"></div>
+      <div class="insight-history">
+        <div>
+          <h3>洞察档案</h3>
+          <p>外部证据卡片与选题试跑分别归档，状态清晰可查。</p>
+        </div>
+        <div id="insight-documents" class="insight-documents"></div>
+      </div>
+    </section>
+
+    <section class="automation shell" aria-labelledby="automation-title">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">后台例程</p>
+          <h2 id="automation-title">安静运行，结果在这里汇合。</h2>
+        </div>
+        <span class="sync-state"><span class="live-dot"></span><span id="automation-status">4 项例程已配置</span></span>
+      </div>
+      <div id="routine-list" class="routine-list"></div>
+      <p class="routine-note">这里展示内容更新的节奏与输出位置。工作台负责汇总和阅读，不绑定具体调度平台。</p>
+    </section>
+
+    <section class="library shell" id="library" aria-labelledby="library-title">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">中枢文库</p>
+          <h2 id="library-title">所有沉淀，一个入口。</h2>
+        </div>
+        <button class="text-button search-trigger" type="button">搜索全部文档</button>
+      </div>
+      <div id="library-grid" class="library-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div><span class="brand-mark small" aria-hidden="true"><i></i><i></i><i></i></span><span>小飞侠的工作台</span></div>
+    <p>中性演示内容。无需账号，不连接真实业务数据。</p>
+    <span id="footer-path">个人工作台</span>
+  </footer>
+
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      <input id="search-input" type="search" placeholder="搜索专项、结论或文档" autocomplete="off" aria-label="搜索文档">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索">Esc</button>
+    </div>
+    <h2 id="search-title" class="sr-only">搜索工作台</h2>
+    <div id="search-results" class="search-results"></div>
+  </dialog>
+
+  <dialog id="document-dialog" class="document-dialog" aria-labelledby="document-dialog-title">
+    <div class="document-toolbar">
+      <div>
+        <span id="document-dialog-type"></span>
+        <h2 id="document-dialog-title"></h2>
+      </div>
+      <button class="icon-button" type="button" data-close-document aria-label="关闭文档">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+      </button>
+    </div>
+    <article id="document-body" class="document-body"></article>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

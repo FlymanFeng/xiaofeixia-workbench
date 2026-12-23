@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="AI+：小飞侠的 AI 产品、用户价值、Data Agent 与前沿课题工作台">
+  <title>AI+ · 小飞侠的工作台</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body class="ai-page">
+  <a class="skip-link" href="#ai-main">跳到主要内容</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="返回小飞侠的工作台首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>小飞侠的工作台</span>
+    </a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="index.html">概览</a>
+      <a href="index.html#rhythm">复盘</a>
+      <a href="index.html#projects">专项</a>
+      <a href="ai.html" class="active">AI+</a>
+      <a href="index.html#library">文库</a>
+    </nav>
+    <div class="top-actions">
+      <a class="back-link" href="index.html">返回工作台</a>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅色" title="切换深浅色">
+        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="ai-main">
+    <section class="ai-hero shell">
+      <div class="hero-meta reveal"><span class="live-dot"></span><span>AI+</span><span class="meta-separator">/</span><span>产品、价值与真实工作流</span></div>
+      <h1 class="reveal" id="ai-title">AI，不只用来追新，<br>更要把事做成。</h1>
+      <p class="ai-hero-copy reveal" id="ai-summary"></p>
+      <div class="ai-hero-actions reveal">
+        <a class="primary-button" href="#data-agent">进入 Data Agent</a>
+        <button class="text-button" id="open-ai-guide" type="button">阅读模块设计依据</button>
+      </div>
+    </section>
+
+    <nav class="ai-section-nav shell" aria-label="AI+ 模块导航">
+      <a href="#weekly">本周关注</a>
+      <a href="#cases">产品案例</a>
+      <a href="#data-agent">Data Agent</a>
+      <a href="#evaluation">价值评测</a>
+      <a href="#competitions">前沿课题</a>
+    </nav>
+
+    <section class="ai-weekly shell" id="weekly" aria-labelledby="weekly-title">
+      <div class="section-heading compact">
+        <div><p class="eyebrow">本周值得关注</p><h2 id="weekly-title">少数变化，真正影响判断。</h2></div>
+        <p>只保留能映射业务或工作方法的内容，<br>每条都回到原始来源。</p>
+      </div>
+      <div id="weekly-list" class="weekly-list"></div>
+    </section>
+
+    <section class="data-agent shell" id="data-agent" aria-labelledby="data-agent-title">
+      <div class="agent-intro">
+        <p class="eyebrow">独立主线</p>
+        <h2 id="data-agent-title">Data Agent 与 FDE</h2>
+        <p id="agent-summary"></p>
+        <a class="text-button" href="#agent-evaluation">查看完整验收框架</a>
+      </div>
+      <div id="agent-principles" class="agent-principles"></div>
+      <div id="agent-capabilities" class="agent-capabilities"></div>
+      <div class="agent-evaluation" id="agent-evaluation">
+        <div class="agent-evaluation-heading">
+          <p class="eyebrow">验收框架</p>
+          <h3>不是“能跑 SQL”，而是“能交付可信结果”。</h3>
+        </div>
+        <div id="evaluation-grid" class="evaluation-grid"></div>
+        <div id="agent-sources" class="agent-sources"></div>
+      </div>
+    </section>
+
+    <section class="ai-cases shell" id="cases" aria-labelledby="cases-title">
+      <div class="section-heading compact">
+        <div><p class="eyebrow">产品与运营案例</p><h2 id="cases-title">学习别人怎么做，<br>也看清为什么不能照搬。</h2></div>
+      </div>
+      <div id="case-list" class="case-list"></div>
+    </section>
+
+    <section class="ai-evaluation shell" id="evaluation" aria-labelledby="evaluation-title">
+      <div class="evaluation-copy">
+        <p class="eyebrow">AI 评测与因果价值</p>
+        <h2 id="evaluation-title">AI 功能验收，<br>不止看模型效果。</h2>
+        <div id="evaluation-formula" class="evaluation-formula"></div>
+      </div>
+      <div id="evaluation-notes" class="evaluation-notes"></div>
+    </section>
+
+    <section class="competitions shell" id="competitions" aria-labelledby="competitions-title">
+      <div class="section-heading compact">
+        <div><p class="eyebrow">前沿课题库</p><h2 id="competitions-title">公开问题，成为自己的训练场。</h2></div>
+        <p id="competition-count"></p>
+      </div>
+      <div class="competition-note">这里以公开难题与业务同构组织内容，强调洞察型改造，不追求刷分。当前为中性演示选题。</div>
+      <div class="competition-toolbar">
+        <div class="filter-group" role="group" aria-label="按课题方向筛选">
+          <button class="filter-chip active" data-group="all" type="button">全部</button>
+          <button class="filter-chip" data-group="causal" type="button">因果归因</button>
+          <button class="filter-chip" data-group="behavior" type="button">行为路径</button>
+          <button class="filter-chip" data-group="supply" type="button">双边供需</button>
+          <button class="filter-chip" data-group="time" type="button">时序根因</button>
+        </div>
+        <div class="competition-filters-right">
+          <select id="tier-filter" aria-label="按课题优先级筛选">
+            <option value="all">全部层级</option>
+            <option value="first">优先课题</option>
+            <option value="second">视野扩展</option>
+            <option value="readonly">只读暂缓</option>
+          </select>
+          <input id="competition-search" type="search" placeholder="搜索课题或业务方向" aria-label="搜索前沿课题">
+        </div>
+      </div>
+      <div id="competition-list" class="competition-list"></div>
+      <div id="competition-empty" class="empty-state" hidden>没有匹配的课题。可换一个方向或关键词。</div>
+    </section>
+
+    <section class="ai-cognition shell" aria-labelledby="cognition-title">
+      <div class="section-heading compact"><div><p class="eyebrow">我的认知</p><h2 id="cognition-title">留下自己的判断，<br>不是别人的观点。</h2></div></div>
+      <div id="cognition-list" class="cognition-list"></div>
+      <button class="text-button" id="open-source-guide" type="button">查看完整信息源与课题筛选建议</button>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div><span class="brand-mark small" aria-hidden="true"><i></i><i></i><i></i></span><span>AI+</span></div>
+    <p>事实回到一手来源，方法回到业务问题。</p>
+    <a href="index.html">返回小飞侠的工作台</a>
+  </footer>
+
+  <dialog id="document-dialog" class="document-dialog" aria-labelledby="document-dialog-title">
+    <div class="document-toolbar">
+      <div><span id="document-dialog-type"></span><h2 id="document-dialog-title"></h2></div>
+      <button class="icon-button" type="button" data-close-document aria-label="关闭文档"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+    </div>
+    <article id="document-body" class="document-body"></article>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="ai-data.js"></script>
+  <script src="ai.js"></script>
+</body>
+</html>
